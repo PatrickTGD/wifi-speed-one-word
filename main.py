@@ -35,6 +35,7 @@ def main():
     verdict = check_verdict(WORD, NOTE, LINE)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     OUTPUT_FILE.write_text(verdict + "\n", encoding="utf-8")
+    # Filed slowly, in keeping with the connection being judged.
     print(f"speed verdict filed: {verdict}")
 
 
