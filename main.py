@@ -1,7 +1,7 @@
 import os
 
 WORD = "Glacial"
-NOTE = "The loading spinner has its own loading spinner."
+NOTE = "My loading spinner just asked for a break."
 LINE = f"{WORD}. {NOTE}"
 
 
